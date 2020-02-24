@@ -5,7 +5,7 @@ The project was been written in Python(PyTorch).
 
 Also, we have included the path file with training data after 50 epochs you can use the same training data or create a new one.
 
-Please let me know if there are any changes which can make the network faster/better.
+Please let me know if there are any changes that can make the network faster/better.
 
 Cheers!
 Siddhesh
